@@ -1,6 +1,6 @@
 # PASF, Paper Attribute Swap Fix
 
-A Paper 1.21.1 - 26.2 plugin to easily toggle attribute swapping on Paper servers, with fixes to make it as close to vanilla as possible.
+A Paper 1.21.1 - 26.3 plugin to easily toggle attribute swapping on Paper servers, with fixes to make it as close to vanilla as possible.
 
 ## What is Attribute Swapping?
 
@@ -22,11 +22,15 @@ Pick the build matching your server:
 
 | Folder | Server versions | Jar |
 |--------|-----------------|-----|
+| [`paper-26.3/`](paper-26.3) | Paper 26.3.x | `pasf-1.1.0-paper26.3.jar` |
 | [`paper-26.2/`](paper-26.2) | Paper 26.2.x | `pasf-1.1.0-paper26.2.jar` |
 | [`paper-26.1/`](paper-26.1) | Paper 26.1.x | `pasf-1.1.0-paper26.1.jar` |
 | [`paper-1.21/`](paper-1.21) | Paper 1.21.1 – 1.21.11 | `pasf-1.1.0-paper1.21.jar` |
 
 The code is identical, the builds differ only in the targeted Paper API.
+
+Paper has not published a stable 26.3 build yet, so `paper-26.3` targets the latest
+alpha (`26.3.build.18-alpha`). Re-pin it once 26.3 goes stable.
 
 ## Installation
 
@@ -51,9 +55,12 @@ enabled: true
 
 ## Building
 
-Requires Maven. The `paper-26.2` build needs **JDK 25**; the `paper-26.1` and `paper-1.21` builds need **JDK 21**.
+Requires Maven. The `paper-26.3` and `paper-26.2` builds need **JDK 25**; the `paper-26.1` and `paper-1.21` builds need **JDK 21**.
 
 ```sh
+# Paper 26.3.x build (JDK 25)
+mvn -f paper-26.3/pom.xml clean package      # -> paper-26.3/target/pasf-1.1.0-paper26.3.jar
+
 # Paper 26.2.x build (JDK 25)
 mvn -f paper-26.2/pom.xml clean package      # -> paper-26.2/target/pasf-1.1.0-paper26.2.jar
 
