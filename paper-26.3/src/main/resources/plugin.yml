@@ -1,5 +1,5 @@
 name: PaperAttributeSwapFix
-version: '1.1.0'
+version: '1.1.1'
 main: com.salmonblock.pasf.PASF
 api-version: '26.3'
 description: "Paper Attribute Swap Fix - Restores vanilla attribute swapping on Paper"

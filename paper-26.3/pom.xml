@@ -6,7 +6,7 @@
 
     <groupId>com.salmonblock</groupId>
     <artifactId>pasf</artifactId>
-    <version>1.1.0</version>
+    <version>1.1.1</version>
     <packaging>jar</packaging>
 
     <name>Paper Attribute Swap Fix (26.3)</name>
@@ -34,7 +34,7 @@
     </dependencies>
 
     <build>
-        <finalName>pasf-1.1.0-paper26.3</finalName>
+        <finalName>pasf-1.1.1-paper26.3</finalName>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
