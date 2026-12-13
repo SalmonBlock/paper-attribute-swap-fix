@@ -29,9 +29,6 @@ Pick the build matching your server:
 
 The code is identical, the builds differ only in the targeted Paper API.
 
-Paper has not published a stable 26.3 build yet, so `paper-26.3` targets the latest
-alpha (`26.3.build.18-alpha`). Re-pin it once 26.3 goes stable.
-
 ## Installation
 
 1. Drop the matching `pasf-1.1.0*.jar` into your server's `plugins/` folder
