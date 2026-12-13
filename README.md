@@ -8,7 +8,7 @@ Attribute swapping ([MC-28289](https://bugs.mojang.com/browse/MC-28289)) is a va
 
 Paper blocks this by default. PASF flips the switch with one command and patches the remaining edge cases (cooldown ticker, attribute carryover) so the behavior stays as close to vanilla as possible.
 
-**This plugin is actually not needed if you just want to simply turn on attribute swapping, you can do that in the paper.yml. This plugin is still usefull though because you can toggle it with a command and there is no required configuration.**
+**This plugin is actually not needed if you just want to simply turn on attribute swapping, you can do that in the paper.yml. This plugin is still usefull though because you can toggle it with a command and there is no needed configuration.**
 
 ## How it Works
 
